@@ -1,1 +1,1 @@
-ökadöfljadsk
+Der Zugriff auf die API erfolgt über die [agspiel.api.Api](https://github.com/KingKevin23/agspiel-python-api/blob/master/agspiel/api/api.py) Klasse
