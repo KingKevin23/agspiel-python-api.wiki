@@ -1,1 +1,9 @@
-Der Zugriff auf die API erfolgt über die [agspiel.api.Api](https://github.com/KingKevin23/agspiel-python-api/blob/master/agspiel/api/api.py) Klasse
+Der Zugriff auf die API erfolgt über die [agspiel.api.Api](https://github.com/KingKevin23/agspiel-python-api/blob/master/agspiel/api/api.py) Klasse. Bevor man auf diese jedoch zugreifen kann, muss die API installieren und in sein Projekt importieren.
+
+### Installation
+
+Die Installation erfolgt über die Kommandozeile, vorausgesetzt wird Python 3.8. Die Installation erfolgt über einen einfachen PIP-Befehl:
+
+```
+pip install agspiel-python-api
+```
