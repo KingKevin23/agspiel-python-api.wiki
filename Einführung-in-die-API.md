@@ -17,3 +17,11 @@ Nachdem die Installation erfolgreich abgeschlossen wurde, kann man die API in se
 ```python
 import agspiel
 ```
+
+### API erzeugen
+
+Um die API nun nutzen zu können, muss man ein Objekt der Klasse [agspiel.api.Api](https://github.com/KingKevin23/agspiel-python-api/blob/master/agspiel/api/api.py) erzeugen. Dies geht so:
+
+```python
+api = agspiel.api.Api("")
+```
