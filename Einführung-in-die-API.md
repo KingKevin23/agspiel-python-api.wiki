@@ -8,8 +8,12 @@ Die Installation erfolgt über die Kommandozeile, vorausgesetzt wird Python 3.8.
 pip install agspiel-python-api
 ```
 
-Alle anderen erforderlichen Python-Module werden automatisch mit installiert.
+Alle anderen erforderlichen Python-Module werden automatisch installiert.
 
 ### In Projekt importieren
 
-Nachdem 
+Nachdem die Installation erfolgreich abgeschlossen wurde, kann man die API in sein Projekt einbinden. Dies erfolgt über einen einfachen Import-Befehl:
+
+```python
+import agspiel
+```
