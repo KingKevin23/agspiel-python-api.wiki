@@ -4,4 +4,6 @@
 
 ## Klassen
 
+1. [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag)
+
 ## Beispiele
