@@ -25,3 +25,7 @@ Um die API nun nutzen zu können, muss man ein Objekt der Klasse [agspiel.api.Ap
 ```python
 api = agspiel.api.Api("")
 ```
+
+### API nutzen
+
+Wenn man nun im vorherigen Schritt ein API-Objekt erzeugt hat, kann man nun die API nutzen. 
