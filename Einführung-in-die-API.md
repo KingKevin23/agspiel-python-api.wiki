@@ -23,8 +23,10 @@ import agspiel
 Um die API nun nutzen zu können, muss man ein Objekt der Klasse [agspiel.api.Api](https://github.com/KingKevin23/agspiel-python-api/blob/master/agspiel/api/api.py) erzeugen. Dies geht so:
 
 ```python
-api = agspiel.api.Api("")
+api = agspiel.api.Api("Deine PHPSESSID")
 ```
+
+Die API nimmt hierbei über den Parameter `phpsessid` die PHPSESSID als String entgegen. Dieser wird genutzt um sich gegenüber dem AGS-Server zu verifizieren. 
 
 ### API nutzen
 
