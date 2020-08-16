@@ -30,4 +30,7 @@ Die API nimmt hierbei über den Parameter `phpsessid` die PHPSESSID als String e
 
 ### API nutzen
 
-Wenn man nun im vorherigen Schritt ein API-Objekt erzeugt hat, kann man nun die API nutzen. 
+Wenn man nun im vorherigen Schritt ein API-Objekt erzeugt hat, kann man nun die API nutzen. Folgende Attribute können abgefragt werden:
+
+* `api_version` -> Version der API von Rady (`int`)
+* `daten_datum` -> Stand der Daten aus Radys API (`datetime`-Objekt)
