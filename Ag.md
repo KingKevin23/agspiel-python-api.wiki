@@ -35,3 +35,7 @@ Von einem Objekt der Klasse Ag lassen sich die folgenden Attribute abfragen:
 * `kredite` -> Alle Kredite der AG (`list`, siehe [Kredit](https://github.com/KingKevin23/agspiel-python-api/wiki/Kredit))
 * `zertifikate` -> Alle Zertifikate der AG (`list`, siehe [Zertifikat](https://github.com/KingKevin23/agspiel-python-api/wiki/Zertifikat))
 * `orders` -> Alle Orders der AG (`list`, siehe [Order](https://github.com/KingKevin23/agspiel-python-api/wiki/Order))
+* `dividende` -> Dividende der AG (`float`)
+* `max_zertis` -> Maximales Zertifikatevolumen der AG (`int`)
+* `tages_hoch` -> Höchster Kurs dieses Tages der AG (`float`)
+* `tages_tief` -> Tiefster Kurs dieses Tages der AG (`float`)
