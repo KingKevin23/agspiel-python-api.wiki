@@ -10,7 +10,8 @@
 4. [Anleihe](https://github.com/KingKevin23/agspiel-python-api/wiki/Anleihe)
 5. [Kredit](https://github.com/KingKevin23/agspiel-python-api/wiki/Kredit)
 6. [Zertifikat](https://github.com/KingKevin23/agspiel-python-api/wiki/Zertifikat)
-7. [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt)
+7. [Order](https://github.com/KingKevin23/agspiel-python-api/wiki/Order)
+8. [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt)
 
 ## Beispiele
 
