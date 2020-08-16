@@ -35,4 +35,4 @@ Wenn man nun im vorherigen Schritt ein API-Objekt erzeugt hat, kann man nun die 
 * `api_version` -> Version der API von Rady (`int`)
 * `daten_datum` -> Stand der Daten aus Radys API (`datetime`-Objekt)
 
-Die wichtigsten Abfragen sind für die meisten jedoch wahrscheinlich die `get_markt()` und `get_ag(wkn:int)` Methode.
+Die wichtigsten Abfragen sind für die meisten jedoch wahrscheinlich die `get_markt()` und `get_ag(wkn:int)` Methode. `get_markt()` liefert ein Objekt der Klasse [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt)
