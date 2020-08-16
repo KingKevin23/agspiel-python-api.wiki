@@ -33,6 +33,6 @@ Die API nimmt hierbei über den Parameter `phpsessid` die PHPSESSID als String e
 Wenn man nun im vorherigen Schritt ein API-Objekt erzeugt hat, kann man nun die API nutzen. Folgende Attribute können abgefragt werden:
 
 * `api_version` -> Version der API von Rady (`int`)
-* `daten_datum` -> Stand der Daten aus Radys API (`datetime`-Objekt)
+* `daten_datum` -> Stand der Daten aus Radys API (`datetime`)
 
 Die wichtigsten Abfragen sind für die meisten jedoch wahrscheinlich die `get_markt()` und `get_ag(wkn:int)` Methode. `get_markt()` liefert ein Objekt der Klasse [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt), während `get_ag(wkn:int)` eine WKN als `int` übergeben bekommt und daraufhin ein passendes Objekt der Klasse [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag) ausgibt.
