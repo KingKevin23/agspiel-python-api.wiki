@@ -1,1 +1,1 @@
-Klasse Ag
+Von einem Objekt der Klasse Ag lassen sich die folgenden Variablen abfragen:
