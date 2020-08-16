@@ -30,3 +30,4 @@ Von einem Objekt der Klasse Ag lassen sich die folgenden Attribute abfragen:
 * `in_agsx` -> Ob die AG im AGSX ist oder nicht (`bool`)
 * `handelsaktivitaet` -> Handelsaktivität der AG (`int`)
 * `ceo` -> CEO der AG (`Ceo`, siehe [Ceo](https://github.com/KingKevin23/agspiel-python-api/wiki/Ceo))
+* `aktien` -> Alle Aktien der AG (`list[Aktie]`)
