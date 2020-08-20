@@ -36,3 +36,9 @@ Wenn man nun im vorherigen Schritt ein API-Objekt erzeugt hat, kann man nun die 
 * `daten_datum` -> Stand der Daten aus Radys API (`datetime`)
 
 Die wichtigsten Abfragen sind für die meisten jedoch wahrscheinlich die `get_markt()` und `get_ag(wkn:int)` Methode. `get_markt()` liefert ein Objekt der Klasse [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt), während `get_ag(wkn:int)` eine WKN als `int` übergeben bekommt und daraufhin ein passendes Objekt der Klasse [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag) ausgibt. Außerdem kann man mit `get_all_ags()` eine Liste mit allen AGs anfordern.
+
+### Hinweise zur Aktualität der Daten
+
+Die Daten in der Python-API sind maximal fünf Minuten alt. Genauer: Bei jedem fünf Minuten Tick (auch zur vollen Stunde) aktualisieren sich die Daten automatisch. Dies geschieht aber erst, wenn aktiv darauf zugegriffen wird. 
+
+Beispiel: Um 14:41 Uhr fragt man von der API den SW/Aktie von AG X ab. Diese Daten haben dann den Stand von 14:41 Uhr. Um 14:45 Uhr würden die Daten aktualisiert. Da man aber erst um 14:48 Uhr erneut auf die Daten von AG X zugreift, haben diese den Stand von 14:48 Uhr.
