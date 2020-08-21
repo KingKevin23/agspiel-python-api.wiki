@@ -14,4 +14,4 @@ for order in ag.orders:
 print(buyvolumen)
 ```
 
-In diesem Beispiel könntet ihr die den Parameter `phpsessid` von der Klasse Api sogar weglassen, da die Orderbuchdaten aus der API von Rady geholt werden und hier somit keine
+In diesem Beispiel könntet ihr die den Parameter `phpsessid` von der Klasse Api sogar weglassen, da die Orderbuchdaten aus der API von Rady geholt werden und hier somit keine Verfikation gegenüber dem AGS-Server erforderlich ist.
