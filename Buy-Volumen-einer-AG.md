@@ -3,7 +3,7 @@ Wenn ihr euch das gesamte Buyvolumen im Orderbuch einer AG ausgeben lassen möch
 ```python
 import agspiel
 
-api = agspiel.api.Api("80ntu1ttmrd8fpmft2st49bud4")
+api = agspiel.api.Api("DEINE PHPSESSID")
 ag = api.get_ag(100001)
 buyvolumen = 0
 
@@ -13,3 +13,5 @@ for order in ag.orders:
 
 print(buyvolumen)
 ```
+
+In diesem Beispiel
