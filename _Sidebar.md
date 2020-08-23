@@ -18,4 +18,4 @@
 ## Beispiele
 
 1. [Buy Volumen einer AG](https://github.com/KingKevin23/agspiel-python-api/wiki/Buy-Volumen-einer-AG)
-1. [Übernahmeschutz](https://github.com/KingKevin23/agspiel-python-api/wiki/Übernahmeschutz)
+1. [Indexanteile an AG](https://github.com/KingKevin23/agspiel-python-api/wiki/Indexanteile-an-AG)
