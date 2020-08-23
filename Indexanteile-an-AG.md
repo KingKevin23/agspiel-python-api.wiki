@@ -48,7 +48,9 @@ ax1.pie(sizes, labels=labels, startangle=90, autopct='%1.1f%%')
 ax1.axis("equal")
 plot.show()
 ```
-#### Ergebnis:
+
+Wenn wir diesen Code nun ausführen, erhalten wir für die Aktionärsstruktur der BEST AG ([#140818](https://www.ag-spiel.de/index.php?section=profil&aktie=140818))
+
 ![Ergebnis](https://i.ibb.co/sbJCfdK/test.png)
 
 In diesem Beispiel könntet ihr die den Parameter phpsessid von der Klasse Api sogar weglassen, da alle Daten aus der API von Rady geholt werden und hier somit keine Verfikation gegenüber dem AGS-Server erforderlich ist.
