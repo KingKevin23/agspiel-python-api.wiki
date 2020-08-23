@@ -48,7 +48,7 @@ ax1.pie(sizes, labels=labels, startangle=90, autopct='%1.1f%%')
 ax1.axis("equal")
 plot.show()
 ```
+#### Ergebnis:
+![Ergebnis](https://i.ibb.co/sbJCfdK/test.png)
 
 In diesem Beispiel könntet ihr die den Parameter phpsessid von der Klasse Api sogar weglassen, da alle Daten aus der API von Rady geholt werden und hier somit keine Verfikation gegenüber dem AGS-Server erforderlich ist.
-
-![Ergebnis](https://i.ibb.co/sbJCfdK/test.png)
