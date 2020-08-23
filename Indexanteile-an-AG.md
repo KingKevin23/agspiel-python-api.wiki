@@ -49,7 +49,7 @@ ax1.axis("equal")
 plot.show()
 ```
 
-Wenn wir diesen Code nun ausführen, erhalten wir für die Aktionärsstruktur der BEST AG ([#140818](https://www.ag-spiel.de/index.php?section=profil&aktie=140818))
+Wenn wir diesen Code nun ausführen, erhalten wir für die Aktionärsstruktur der BEST AG ([#140818](https://www.ag-spiel.de/index.php?section=profil&aktie=140818)) die folgende Verteilung nach Indizes:
 
 ![Ergebnis](https://i.ibb.co/sbJCfdK/test.png)
 
