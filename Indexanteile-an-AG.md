@@ -1,3 +1,5 @@
+Wenn ihr euch für die Aktionärsstruktur einer AG nach Indizes interessiert (etwa um einen möglichen Übernahmeschutz durch den eigenen Index zu überprüfen), könnt ihr euch dies mithilfe des folgenden Codes (am Beispiel der BEST AG ([#140818](https://www.ag-spiel.de/index.php?section=profil&aktie=140818))) auch grafisch anzeigen lassen. 
+
 ```python
 import agspiel
 from matplotlib import pyplot as plot
