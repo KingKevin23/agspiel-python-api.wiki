@@ -52,3 +52,6 @@ Von einem Objekt der Klasse Ag lassen sich die folgenden Attribute abfragen:
 * `fp_30d` -> Entwicklung des Fairen Preises in den letzten 30 Tagen (`float`)
 * `fp_60d` -> Entwicklung des Fairen Preises in den letzten 60 Tagen (`float`)
 * `fp_90d` -> Entwicklung des Fairen Preises in den letzten 90 Tagen (`float`)
+* `ordner` -> Ordner in der sich die AG befindet (`str`)
+* `kauf_kurs` -> Persönlicher Einkaufskurs bei der AG (`float`)
+* `kauf_anzahl` -> Anzahl Aktien der AG im eigenen Depot (`int`)
