@@ -1,10 +1,10 @@
 Wenn ihr euch für die Aktionärsstruktur einer AG nach Indizes interessiert (etwa um einen möglichen Übernahmeschutz durch den eigenen Index zu überprüfen), könnt ihr euch dies mithilfe des folgenden Codes (am Beispiel der BEST AG ([#140818](https://www.ag-spiel.de/index.php?section=profil&aktie=140818))) auch grafisch anzeigen lassen. Hierzu benötigt ihr noch das `matplotlib` Paket, welches ihr wie diese Python-API mit dem Kommandozeilenbefehl `pip install matplotlib` installieren könnt.
 
 ```python
-import agspiel
+from agspiel.api import Api
 from matplotlib import pyplot as plot
 
-api = agspiel.api.Api("Deine PHPSESSID")
+api = Api("Deine PHPSESSID")
 ag = api.get_ag(140818)
 aktionaersstruktur = ag.aktionaere
 aktienanzahl = ag.aktienanzahl
