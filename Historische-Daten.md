@@ -1,0 +1,1 @@
+Für diesen Abschnitt wird die [Einführung in die API](https://github.com/KingKevin23/agspiel-python-api/wiki/Einführung-in-die-API) voraussetzt. Solltest du dies noch nicht gelesen haben, so hole dies nun bitte nach.
