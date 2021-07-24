@@ -16,4 +16,8 @@ Wie im Einführungsabschnitt erklärt, muss man sich nun ein AG-Objekt ausgeben 
 ag = api.get_ag(100001, date(2021, 4, 23))
 ```
 
-Sofern die AG zum angegebenen Zeitpunkt existiert hat und Daten für diesen Zeitpunkt vorhanden sind, ist die Anfrage erfolgreich. Liegt das Datum in der Vergangenheit (was der Sinn dieser Abfrage ist), dann erhält man ein Objekt der Klasse HistorischeAg. Ist das Datum der heutige Tag, erhält man ein ganz normales Objekt der Klasse [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag).
+Sofern die AG zum angegebenen Zeitpunkt existiert hat und Daten für diesen Zeitpunkt vorhanden sind, ist die Anfrage erfolgreich. Liegt das Datum in der Vergangenheit (was der Sinn dieser Abfrage ist), dann erhält man ein Objekt der Klasse HistorischeAg mit den Daten vom 23.4.2021. Ist das Datum der heutige Tag, erhält man ein ganz normales Objekt der Klasse [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag).
+
+### Hinweise zur Genauigkeit der Daten
+
+Die Daten sollen möglichst den Daten des Tagesabschlusses entsprechen. Da die Daten jedoch täglich zwischen 1-3 Uhr gesammelt werden, kann dies logischerweise nicht zu 100% dem gewünschten Ergebnis entsprechen. Daraus folgt übrigens auch, dass wenn man die Daten für den 23.4.2021 anfragt, man in Wirklichkeit die Daten vom 24.4.2021 um ca. 3 Uhr erhält.
