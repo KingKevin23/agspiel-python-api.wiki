@@ -35,7 +35,7 @@ Wenn man nun im vorherigen Schritt ein API-Objekt erzeugt hat, kann man nun die 
 * `api_version` -> Version der API von Rady (`int`)
 * `daten_datum` -> Stand der Daten aus Radys API (`datetime`)
 
-Die wichtigsten Abfragen sind für die meisten jedoch wahrscheinlich die `get_markt()` und `get_ag(wkn:int)` Methode. `get_markt()` liefert ein Objekt der Klasse [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt), während `get_ag(wkn:int)` eine WKN als `int` übergeben bekommt und daraufhin ein passendes Objekt der Klasse [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag) ausgibt. Außerdem kann man mit `get_all_ags()` eine Liste mit allen AGs anfordern. Es ist ebenfalls möglich an historische Daten zu gelangen, hierzu lies bitte den Abschnitt [Historische Daten](https://github.com/KingKevin23/agspiel-python-api/wiki/Historische-Daten).
+Die wichtigsten Abfragen sind für die meisten jedoch wahrscheinlich die `get_markt()` und `get_ag(wkn:int)` Methode. `get_markt()` liefert ein Objekt der Klasse [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt), während `get_ag(wkn:int)` eine WKN als `int` übergeben bekommt und daraufhin ein passendes Objekt der Klasse [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag) ausgibt. Außerdem kann man mit `get_all_ags()` eine Liste mit allen AGs anfordern. Es ist ebenfalls möglich an historische Daten zu gelangen, hierzu gibt es Infos im Abschnitt [Historische Daten](https://github.com/KingKevin23/agspiel-python-api/wiki/Historische-Daten).
 
 ### Hinweise zur Aktualität der Daten
 
