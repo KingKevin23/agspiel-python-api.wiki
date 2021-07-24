@@ -6,16 +6,16 @@
 ## Klassen
 
 1. [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag)
-2. [Ceo](https://github.com/KingKevin23/agspiel-python-api/wiki/Ceo)
-3. [Aktie](https://github.com/KingKevin23/agspiel-python-api/wiki/Aktie)
-4. [Aktionaer](https://github.com/KingKevin23/agspiel-python-api/wiki/Aktionaer)
-5. [Anleihe](https://github.com/KingKevin23/agspiel-python-api/wiki/Anleihe)
-6. [Kredit](https://github.com/KingKevin23/agspiel-python-api/wiki/Kredit)
-7. [Zertifikat](https://github.com/KingKevin23/agspiel-python-api/wiki/Zertifikat)
-8. [Order](https://github.com/KingKevin23/agspiel-python-api/wiki/Order)
-9. [Index](https://github.com/KingKevin23/agspiel-python-api/wiki/Index)
-10. [Kapitalmassnahme](https://github.com/KingKevin23/agspiel-python-api/wiki/Kapitalmassnahme)
-11. [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt)
+1. [Ceo](https://github.com/KingKevin23/agspiel-python-api/wiki/Ceo)
+1. [Aktie](https://github.com/KingKevin23/agspiel-python-api/wiki/Aktie)
+1. [Aktionaer](https://github.com/KingKevin23/agspiel-python-api/wiki/Aktionaer)
+1. [Anleihe](https://github.com/KingKevin23/agspiel-python-api/wiki/Anleihe)
+1. [Kredit](https://github.com/KingKevin23/agspiel-python-api/wiki/Kredit)
+1. [Zertifikat](https://github.com/KingKevin23/agspiel-python-api/wiki/Zertifikat)
+1. [Order](https://github.com/KingKevin23/agspiel-python-api/wiki/Order)
+1. [Index](https://github.com/KingKevin23/agspiel-python-api/wiki/Index)
+1. [Kapitalmassnahme](https://github.com/KingKevin23/agspiel-python-api/wiki/Kapitalmassnahme)
+1. [Markt](https://github.com/KingKevin23/agspiel-python-api/wiki/Markt)
 
 ## Beispiele
 
