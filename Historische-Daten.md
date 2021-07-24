@@ -7,3 +7,5 @@ Um auch historische Daten abfragen zu können, muss man dem [agspiel.api.Api](ht
 ```python
 api = agspiel.api.Api("Deine PHPSESSID", "Dein API-Key")
 ```
+
+Aktuell funktioniert dies nur, wenn man im AG-Spiel einen Premiumaccount hat.
