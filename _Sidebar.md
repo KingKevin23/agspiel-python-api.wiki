@@ -6,6 +6,7 @@
 ## Klassen
 
 1. [Ag](https://github.com/KingKevin23/agspiel-python-api/wiki/Ag)
+1. [HistorischeAg](https://github.com/KingKevin23/agspiel-python-api/wiki/HistorischeAg)
 1. [Ceo](https://github.com/KingKevin23/agspiel-python-api/wiki/Ceo)
 1. [Aktie](https://github.com/KingKevin23/agspiel-python-api/wiki/Aktie)
 1. [Aktionaer](https://github.com/KingKevin23/agspiel-python-api/wiki/Aktionaer)
