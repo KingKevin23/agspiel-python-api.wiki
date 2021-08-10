@@ -3,7 +3,7 @@ Von einem Objekt der Klasse HistorischeAg lassen sich die folgenden Attribute ab
 * `wkn` -> WKN der AG (`int`)
 * `datum` -> Datum der Daten der AG (`date`)
 * `name` -> Name der AG (`str`)
-* `gruendung` -> Zeitpunkt der Gründung (`datetime`) (Uhrzeit ist hier immer 0:00 Uhr)
+* `gruendung` -> Zeitpunkt der Gründung (`datetime`, Uhrzeit ist hier immer 0:00 Uhr)
 * `aktienanzahl` -> Aktienanzahl der AG (`int`)
 * `kurs` -> Kurs der AG (`float`)
 * `brief` -> Briefkurs der AG (`float`)
