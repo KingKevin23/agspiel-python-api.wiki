@@ -41,6 +41,7 @@ Von einem Objekt der Klasse Ag lassen sich die folgenden Attribute abfragen:
 * `khs` -> Alle Kapitalherabsetzungen der AG (`list`, siehe [Kapitalmassnahme](https://github.com/KingKevin23/agspiel-python-api/wiki/Kapitalmassnahme))
 * `dividende` -> Dividende der AG (`float`)
 * `max_zertis` -> Maximales Zertifikatevolumen der AG (`int`)
+* `uebernahmeschutz` -> Ob die AG systemseitigen Übernahmeschutz hat (`bool`)
 * `tages_hoch` -> Höchster Kurs dieses Tages der AG (`float`)
 * `tages_tief` -> Tiefster Kurs dieses Tages der AG (`float`)
 * `kurs_14d` -> Entwicklung des Kurses in den letzten 14 Tagen (`float`)
